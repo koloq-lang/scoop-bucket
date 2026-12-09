@@ -1,0 +1,20 @@
+{
+    "version": "1.0.0-rc.1",
+    "description": "Koloq Runtime: runs Koloq programs and applications",
+    "homepage": "https://koloq.org",
+    "license": "MIT|Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b33/koloq-runtime-1.0.0-rc.1-windows-x86_64.zip",
+            "hash": "d755cbcd4f1f9f9226248ed1d4080f736dcf273fc925de1382908c34b535f61d",
+            "extract_dir": "koloq-runtime-1.0.0-rc.1-windows-x86_64"
+        },
+        "arm64": {
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b33/koloq-runtime-1.0.0-rc.1-windows-arm64.zip",
+            "hash": "d73621b0b262887c491187fb0d706be61c7007b1637b162e21b276404ba103fe",
+            "extract_dir": "koloq-runtime-1.0.0-rc.1-windows-arm64"
+        }
+    },
+    "pre_install": "if (Test-Path \"$scoopdir\\apps\\koloq\\current\") { throw 'koloq-runtime cannot be installed beside koloq, which has the same commands: scoop uninstall koloq first' }",
+    "env_add_path": "bin"
+}
