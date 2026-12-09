@@ -1,0 +1,21 @@
+{
+    "version": "1.0.0-rc.1",
+    "description": "Koloq Development Kit: compiler, virtual machine, package manager and tools",
+    "homepage": "https://koloq.org",
+    "license": "MIT|Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b33/koloq-1.0.0-rc.1-windows-x86_64.zip",
+            "hash": "4f66ff55a6e980caabbae0dabd6842db3dfc3f78c1e7fb444bf46c4a63fc8bac",
+            "extract_dir": "koloq-1.0.0-rc.1-windows-x86_64"
+        },
+        "arm64": {
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b33/koloq-1.0.0-rc.1-windows-arm64.zip",
+            "hash": "ed22afed603c56fa7fb5d8191b4f53f306e6e2fd43d39b75ce0363b25fdc27b5",
+            "extract_dir": "koloq-1.0.0-rc.1-windows-arm64"
+        }
+    },
+    "pre_install": "if (Test-Path \"$scoopdir\\apps\\koloq-runtime\\current\") { throw 'koloq cannot be installed beside koloq-runtime, which has the same commands: scoop uninstall koloq-runtime first' }",
+    "notes": "The skills for coding agents are linked with: koloq skills install --user",
+    "env_add_path": "bin"
+}
