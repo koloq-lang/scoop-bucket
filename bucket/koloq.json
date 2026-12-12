@@ -1,17 +1,17 @@
 {
-    "version": "1.0.0-rc.2",
+    "version": "1.0.0-rc.2+b36",
     "description": "Koloq Development Kit: compiler, virtual machine, package manager and tools",
     "homepage": "https://koloq.org",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/koloq-lang/koloq/releases/download/b35/koloq-1.0.0-rc.2-windows-x86_64.zip",
-            "hash": "a10c51ccd3cf9e66aba789657fa64884ddadc799cf7e5e87789092102453d18d",
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b36/koloq-1.0.0-rc.2-windows-x86_64.zip",
+            "hash": "1da3b075459a0f15f17fc5828e2b3758af0fc20dd2731f5168541c3cd47cb741",
             "extract_dir": "koloq-1.0.0-rc.2-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/koloq-lang/koloq/releases/download/b35/koloq-1.0.0-rc.2-windows-arm64.zip",
-            "hash": "a6a27ba3aee7078188051381ec3ed3a78fd8e65030fb7ca89966e85fad32892c",
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b36/koloq-1.0.0-rc.2-windows-arm64.zip",
+            "hash": "b85013f589be7ead5bbd42f606defb2abd46cb6426aefd09dfc5d5013e4712b8",
             "extract_dir": "koloq-1.0.0-rc.2-windows-arm64"
         }
     },
