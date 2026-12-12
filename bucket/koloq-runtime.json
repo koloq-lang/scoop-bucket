@@ -1,17 +1,17 @@
 {
-    "version": "1.0.0-rc.2",
+    "version": "1.0.0-rc.2+b36",
     "description": "Koloq Runtime: runs Koloq programs and applications",
     "homepage": "https://koloq.org",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/koloq-lang/koloq/releases/download/b35/koloq-runtime-1.0.0-rc.2-windows-x86_64.zip",
-            "hash": "d3f0fa8f807a32ffb03d00b5b3100b43280b0bc6802fe2821a141b7215a8f108",
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b36/koloq-runtime-1.0.0-rc.2-windows-x86_64.zip",
+            "hash": "8e9b0b8ad404c3209fefd3772403e10ad7e515c29188a8b23ed4e21d88a36488",
             "extract_dir": "koloq-runtime-1.0.0-rc.2-windows-x86_64"
         },
         "arm64": {
-            "url": "https://github.com/koloq-lang/koloq/releases/download/b35/koloq-runtime-1.0.0-rc.2-windows-arm64.zip",
-            "hash": "9b8d4042a5628a3d05a61a187e9c4d929cfc069b31d686c50968f24bfa89f28b",
+            "url": "https://github.com/koloq-lang/koloq/releases/download/b36/koloq-runtime-1.0.0-rc.2-windows-arm64.zip",
+            "hash": "2361aa624d50d521a836c65120a3eca3321ef4e278c33f485cb7409ce7b42711",
             "extract_dir": "koloq-runtime-1.0.0-rc.2-windows-arm64"
         }
     },
